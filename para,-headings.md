@@ -1,2 +1,8 @@
 <p>fggcfdt</p>
 <h1> </h1>...<h6></h6>
+always use only one h1 tag to identify it as heading for engines...
+We can use image tag to embed images. For example,<imgsrc="http://www.onetravelgirl.com/wp-content/uploads/2019/01/beautiful-mountains-of-the-world.jpg"alt="Beautiful Mountains"/>We can also give it a fixed width and height by using the “width” and “height” attributes.<imgsrc="http://www.onetravelgirl.com/wp-content/uploads/2019/01/beautiful-mountains-of-the-world.jpg"alt="Beautiful Mountains"width="600"height="350"/>
+
+The “src” attribute:We add the source attribute to give the location of the image. The image can be either online or offline.The “alt” attribute:This is an alternate text for image. It has two main purpose. First, if the image could not be loaded for any reason, it shows this text to your website users.Second, this attribute helps search engines index the image.
+There are 2 types of lists:●Ordered List●Unordered List.You can use the <ol></ol> tag to create an ordered list and to create list items you can use <li></li> tags. Ordered Lists have a sequence. This sequence can be:●Numbers: 1, 2, 3,....●Uppercase Alphabets: A, B, C, ...●Lowercase Alphabets: a,  b, c, ...●Uppercase Roman Numerals: I, II, III, IV, ...●Lowercase Roman Numerals: i, ii, iii, iv, ...We can change this sequence by using the CSS property “list-style-type”
+Unordered Lists have NO sequence. They are more like bullet points.You can use the <ul></ul> tag to create an unordered list and to create list items you can use <li></li> tags.The unordered list also has different styles:●Disc●Square●Circle●None
