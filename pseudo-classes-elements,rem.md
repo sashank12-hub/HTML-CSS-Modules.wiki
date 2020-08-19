@@ -29,3 +29,17 @@
 :target	#news:target	Selects the current active #news element (clicked on a URL containing that anchor name)
 :valid	input:valid	Selects all <input> elements with a valid value
 :visited	a:visited	Selects all visited links
+
+elements
+::selection,
+before ,after,
+content:  ;
+firstline,lastline,first letter,
+
+scrollbar,placeholders
+
+give font size inside html element and use rem thre after
+
+
+
+
