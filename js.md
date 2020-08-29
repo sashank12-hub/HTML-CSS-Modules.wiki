@@ -111,3 +111,111 @@ this.tags.forEach(function(tag){console.log(tag);});
 
 
 
+
+
+splice,slice,tolowercase();indexof("worldwar 2"),lastindexof
+use slice(i,i+1) or anyelse usecharAt(i) to find char at i
+
+we have seen using for loop and slicing combination to see if string matches next we used index of to see if it matches and then used if to replacee it
+but directly we can use .replace("old","new") to replaxce in js to replace it once but if want to replace multipletimes text of old then use the syntax
+.replace(/old/g,"new");math.ceil,math.floor,math.random,parseInt("89"),parseFloat("3.3") to convo string into values before operation
+
+
+Number("23") to convert float or int to number
+var name=124;
+var method=name.tostring(); will give "124"
+var method =name.tofixed(2) to limit no of digits to 2 after decimal
+ var name= new Date();
+name is date time and zone
+cane use var alpha = name.get Day(); will give number from 0 to 6 whre 0 is sunday similarly can use getmonth,getdate,getsenconds,gethours,...similary use set date,time,montg,hours,seconds,minutes
+
+
+
+                                        adding js with html
+<a href="#" onclick="alert('hi')";>click</a>
+As an HTML coder, you're familiar with the beginning and end of this markup, <a href=
+and >Click</a>
+But when the user clicks this link, it behaves differently than normal hyperlinks. Instead of
+taking the user to another page, or to a named anchor on the same page, it displays an alert
+saying "Hi".
+you aren't allowed to nest double quotes within double quotes or single
+quotes within single quotess. Since the entire JavaScript statement is enclosed in double
+quotes, you have to enclose the alert message in single quotes.
+
+
+But there's a problem with the markup above. <a href="#" tells the browser to reload
+the page. This means that if the user has scrolled down to the link, the click, in addition to
+running the JavaScript code, will scroll the page back to the top—an action you don't normally
+want. I've included this flawed approach, using <a href="#", because you'll run into here and
+there in other people's work, but you'll probably prefer this approach:
+<a href="JavaScript:void(0)" onClick="alert('Hi');">Click</a>
+Suppose that when the user clicks a button, an alert displays saying, "Hello world!"
+Here's the code.
+<input type="button" value="Click" onClick="alert('Hello world!');">
+
+
+
+
+<img src="before-pic.jpg" onMouseover="src='after-pic.jpg'">
+
+
+<h1 onMouseover="alert('Be sure to get your shopping done today.');">World Ends Tomorrow</h1>
+
+Here's a JavaScript alternative to the preferred CSS color-change on hover.
+<a href="index.html" onMouseover="this.style.color='green';">Home Page</a>
+
+In the example we started with, the model's before-and-after pictures, the onMouseover
+event handler replaces the "before" picture with the "after" picture when the user mouses over
+the image. Normally, you'd want the image to revert to the original when the user mouses away
+from the picture. So you'd combine the onMouseover event handler with the onMouseout event
+handler.
+<img src="before-pic.jpg" onMouseover="src='after-pic.jpg'"
+onMouseout="src='before-pic.jpg'">
+This markup handles both the onFocus and the onBlur events.
+Email:<br>
+<input type="text"  onFocus="this.style.backgroundColor='yellow';"
+onBlur="this.style.backgroundColor='white';">
+
+
+I'm going to give the email field an id.
+
+Next, I'm going to add an event-handler, using the keyword onSubmit.
+<form onSubmit="checkAddress('email');">
+Email:
+<input type="text" id="email">
+<input type="submit" value="Submit">
+</form>
+where the id that I added to the field comes in. Here's the code for the function.
+1 function checkAddress(fieldId) {
+2 if (document.getElementById(fieldId).value === "") {
+3 alert("Email address required.");
+4 }
+5 }
+
+<form>
+ZIP:<br>
+<input type="text" id="zip" onBlur="fillCity();"><br>
+City:<br>
+<input type="text" id="city">
+</form>
+When the user clicks out of the ZIP field, the onBlur event triggers the fillCity
+function. This is the code.
+1 function fillCity() {
+2 var cityName;
+3 var zipEntered = document.getElementById("zip").value;
+4 switch (zipEntered) {
+5 case "60608" :
+6 cityName = "Chicago";
+7 break;
+8 case "68114" :
+9 cityName = "Omaha";
+10 break;
+11 case "53212" :
+12 cityName = "Milwaukee";
+13 }
+14 document.getElementById("city").value = cityName;
+15 }
+This example shows that you can not only read a value in a field with
+document.getElementById..., but can also "write" a value into a field.
+
+
