@@ -177,6 +177,28 @@ Email:<br>
 onBlur="this.style.backgroundColor='white';">
 
 
+
+
+
+
+<p id="slowLoris">
+Slow lorises are a group of several species of strepsirrhine primates which make up the genus Nycticebus.
+<a href="javascript:void(0);" onClick="expandLoris();"><em>Click for more.</em></a>
+</p>
+An id is assigned to the paragraph, which will be used by the function. When the user
+clicks the link, a function, expandLoris, is called.
+This is the function.
+1 function expandLoris() {
+2 var expandedParagraph = "Slow lorises are a group of several species of trepsirrhine primates which
+make up the genus Nycticebus. They have a round head, narrow snout, large eyes, and a variety of
+distinctive coloration patterns that are species-dependent. The hands and feet of slow lorises have several
+adaptations that give them a pincer-like grip and enable them to grasp branches for long periods of time.
+Slow lorises have a toxic bite, a rare trait among mammals.";
+3 document.getElementById("slowLoris").innerHTML = expandedParagraph;
+4 }
+
+
+
 I'm going to give the email field an id.
 
 Next, I'm going to add an event-handler, using the keyword onSubmit.
@@ -217,5 +239,60 @@ function. This is the code.
 15 }
 This example shows that you can not only read a value in a field with
 document.getElementById..., but can also "write" a value into a field.
+
+<img src="blobfish.jpg" id="ugly" onClick="makeInvisible();">
+You have a CSS class for invisibility.
+.hidden {display:none;}
+The function called by the event handler gives the image a class of "hidden," so it
+disappears.
+1 function makeInvisible() {
+2 document.getElementById("ugly").className = "hidden";
+3 }
+When the function is called, it assigns the "hidden" class to the element with the id "ugly."
+The image disappears.
+This is just a variation on things you've already learned,
+document.getElementById(theElementId).value (for form fields) and
+document.getElementById(theElementId).innerHTML (for paragraphs, divs, and
+other HTML elements).
+It's className, in camelCase, not class.
+Assigning a class to an element this way replaces any classes that the element has been
+assigned in the static markup.
+
+
+If you want to add a class to an element, preserving its existing classes, you can do it. For
+example, suppose you have a paragraph with a class that styles it in Verdana, size 1 em. When
+the user mouses over it, you want to double its size to 2 em. But you don't want to lose the
+Verdana styling of its original class. Rather than replace the class that styles it in Verdana, you
+want to retain that class and add the class that enlarges the font. Let's say the element has the id
+164
+"p1". This is the function.
+1 function makeBig() {
+2 document.getElementById("p1").className += " big";
+3 }
+Compared with the code that replaces all the existing classes with a new one, this code
+has two small differences.
+It's += instead of just =.
+A space before the class name is required
+
+
+var par = document.getElementsByTagName("p");The variable, par, now holds an array-like collection of all the paragraphs in the
+document. Suppose, to keep things simple, that the body of the document comprises just three
+paragraphs.
+<p>This bed is too small.</p>
+<p>This bed is too big.</p>
+<p>This bed is just right.</p>
+par[0] is the first paragraph. par[1] is the second paragraph. par[2] is the third
+paragraph. par.length is 3, the number of items in the collection.
+If you write...
+var textInMiddleParagraph = par[1].innerHTML;
+
+
+
+
+
+
+
+
+
 
 
