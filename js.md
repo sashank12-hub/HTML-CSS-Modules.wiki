@@ -188,14 +188,14 @@ Slow lorises are a group of several species of strepsirrhine primates which make
 An id is assigned to the paragraph, which will be used by the function. When the user
 clicks the link, a function, expandLoris, is called.
 This is the function.
-1 function expandLoris() {
-2 var expandedParagraph = "Slow lorises are a group of several species of trepsirrhine primates which
+function expandLoris() {
+var expandedParagraph = "Slow lorises are a group of several species of trepsirrhine primates which
 make up the genus Nycticebus. They have a round head, narrow snout, large eyes, and a variety of
 distinctive coloration patterns that are species-dependent. The hands and feet of slow lorises have several
 adaptations that give them a pincer-like grip and enable them to grasp branches for long periods of time.
 Slow lorises have a toxic bite, a rare trait among mammals.";
-3 document.getElementById("slowLoris").innerHTML = expandedParagraph;
-4 }
+document.getElementById("slowLoris").innerHTML = expandedParagraph;
+}
 
 
 
