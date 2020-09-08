@@ -287,10 +287,82 @@ If you write...
 var textInMiddleParagraph = par[1].innerHTML;
 
 
+<p id="demo"></p>
+
+<script>
+var fruits, text, fLen, i;
+fruits = ["Banana", "Orange", "Apple", "Mango"];
+fLen = fruits.length;
+
+text = "<ul>";
+for (i = 0; i < fLen; i++) {
+  text += "<li>" + fruits[i] + "</li>";
+}
+text += "</ul>";
+
+document.getElementById("demo").innerHTML = text;
+</script>
+
+The instanceof operator returns true when used on an array:document.getElementById("demo").innerHTML = fruits instanceof Array;
+The join() method also joins all array elements into a string.
+
+It behaves just like toString(), but in addition you can specify the separator:document.getElementById("demo").innerHTML = fruits.join(" * ");
+
+ Math.max.apply(null, arr); for using sort need comparator function in case of numbers sort(function(a,b)r{return a-b;};));
+The forEach() method calls a function (a callback function) once for each array element.
+var numbers = [45, 4, 9, 16, 25];
+numbers.forEach(myFunction);
+
+function myFunction(value) {
+  txt = txt + value + "<br>";
 
 
+The map() method creates a new array by performing a function on each array element.
+
+The map() method does not execute the function for array elements without values.
+
+The map() method does not change the original array.
+
+var numbers1 = [45, 4, 9, 16, 25];
+var numbers2 = numbers1.map(myFunction);
+
+document.getElementById("demo").innerHTML = numbers2;
+
+function myFunction(value, index, array) {
+  return value * 2;
+}
 
 
+The filter() method creates a new array with array elements that passes a test.
+var over18 = numbers.filter(myFunction);
+
+function myFunction(value, index, array) {
+  return value > 18;
+
+The reduce() method runs a function on each array element to produce (reduce it to) a single value.
+
+var numbers1 = [45, 4, 9, 16, 25];
+var sum = numbers1.reduce(myFunction);
+
+function myFunction(total, value, index, array) {
+  return total + value;
+}
+The every() method check if all array values pass a test.
+var numbers = [45, 4, 9, 16, 25];
+var allOver18 = numbers.every(myFunction);
+
+document.getElementById("demo").innerHTML = "All over 18 is " + allOver18;
+
+function myFunction(value, index, array) {
+  return value > 18;
+}All over 18 is false
+The findIndex() method returns the index of the first array element that passes a test function.
+var first = numbers.findIndex(myFunction);
+
+function myFunction(value, index, array) {
+  return value > 18;
+}
+forin for of for 
 
 
 
