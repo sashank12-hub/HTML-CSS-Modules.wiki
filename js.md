@@ -62,7 +62,7 @@ const c=[...first,...second];spread operator for concat
 const number=[1,2,3];
 const s=number.join(',');---gives--1,2,3 as  string 
 numbesrs.sort();----
-numbers.reverse;---both for numbers
+numbers.reverse();---both for numbers
 if objects to be sorted thrn
 courses.sort(function(a,b){
 const namea=a.name.toLowerCase();
@@ -383,7 +383,9 @@ function myFunction() {
   }
   catch(err) {
     message.innerHTML = "Input is " + err;
-  }
+  } if (a>0)return("YES");
+        else if(a==0) throw new Error("Zero Error");
+        else  throw new Error("Negative Error");
 }
 </script>
 
@@ -419,3 +421,39 @@ function myFunction() {
   document.getElementById("demo").innerHTML = txt;
 }
 </script>
+Any JavaScript object can be stringified (converted to a string) with the JavaScript function JSON.stringify():
+var myString = JSON.stringify(person);
+JSON.stringify will not stringify functions:<script>
+var person = {name:"John", age:function () {return 30;}};
+person.age = person.age.toString();
+
+var myString = JSON.stringify(person);
+document.getElementById("demo").innerHTML = myString;
+</script>
+ var str = "Is this all there is?";
+  var patt1 = /[^a-h]/g;
+  var result = str.match(patt1);
+function vowelsAndConsonants(s) {
+    var pattern=/[a,e,i,o,u]/g;
+    var result=s.match(pattern);
+    /*for(var i=0;i<result.length;i++){
+        console.log(result[i]);
+    }*/
+    var pattern1=/[^a,e,i,o,u]/g;
+    var result1=s.match(pattern1);
+    var r= result.concat(result1);
+for(var i=0;i<r.length;i++){
+        console.log(r[i]);
+    }
+}
+ // "cdbbdbsbz".match(/d(b+)d/g) outputs Array [ "dbbd" ]
+
+
+
+var patt1 = /^is/m;Do a multiline search for "is" at the beginning of each line in a string:
+Do a global, multiline search for "is" at the end of each line in a string:var patt1 = /is$/gm;
+The n+ quantifier matches any string that contains at least one n.
+var patt1 = /n+/g;
+Do a global search for at least one word character:var patt1 = /\w+/g;
+The n* quantifier matches any string that contains zero or more occurrences of n.
+Do a global search for an "l", followed by zero or more "o" characters:var patt1 = /lo*/g;
