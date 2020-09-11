@@ -334,6 +334,13 @@ function myFunction(value, index, array) {
 
 
 The filter() method creates a new array with array elements that passes a test.
+
+The test() method tests for a match in a string.
+
+This method returns true if it finds a match, otherwise it returns false.
+var str = "The best things in life are free";
+var patt = new RegExp("e");
+var res = patt.test(str);
 var over18 = numbers.filter(myFunction);
 
 function myFunction(value, index, array) {
@@ -457,3 +464,79 @@ var patt1 = /n+/g;
 Do a global search for at least one word character:var patt1 = /\w+/g;
 The n* quantifier matches any string that contains zero or more occurrences of n.
 Do a global search for an "l", followed by zero or more "o" characters:var patt1 = /lo*/g;
+Do a global search for a "1", followed by zero or** one **"0" characters:
+
+var str = "1, 100 or 1000?";
+var patt1 = /10?/g;
+Do a global search for a substring that contains a sequence of at least three digits:
+
+var str = "100, 1000 or 10000?";
+var patt1 = /\d{3,}/g;
+<script>
+function myFunction() {
+  var str = "That's hoot!";
+  var patt1 = /h..t/g;
+  var result = str.match(patt1);
+  document.getElementById("demo").innerHTML = result;
+}
+</script>
+hoot
+
+The includes() method determines whether a string contains the characters of a specified string.
+
+This method returns true if the string contains the characters, and false if not.
+
+Note: The includes() method is case sensitive.
+var str = "Hello world, welcome to the universe.";
+var n = str.includes("world");Use the prototype property to add a new property to all objects of a given type:<script>
+function employee(name, jobtitle, born) {
+  this.name = name;
+  this.jobtitle = jobtitle;
+  this.born = born;
+}
+employee.prototype.salary = 2000;
+
+var fred = new employee("Fred Flintstone", "Caveman", 1970);
+document.getElementById("demo").innerHTML = fred.salary;
+</script>
+Make a new string by copying a string twice:
+
+var str = "Hello world!";
+str.repeat(2);The JavaScript prototype property also allows you to add new methods to objects constructors:
+
+Example
+function Person(first, last, age, eyecolor) {
+  this.firstName = first;
+  this.lastName = last;
+  this.age = age;
+  this.eyeColor = eyecolor;
+}
+
+Person.prototype.name = function() {
+  return this.firstName + " " + this.lastName;
+};
+
+With the apply() method, you can write a method that can be used on different objects.var person = {
+  fullName: function() {
+    return this.firstName + " " + this.lastName;
+  }
+}
+var person1 = {
+  firstName: "Mary",
+  lastName: "Doe"
+}
+person.fullName.apply(person1);  // Will return "Mary Doe"
+self invoking function define once and use......variable.....
+var add = (function (name) {
+  var counter = 0;
+  return function () {counter += 1; return (counter.toString()+name);}
+})();
+undefined
+add("sai");
+"1sai"
+add("sai");
+"2sai"
+add("sai");
+"3sai"
+add("sai");
+"4sai"
