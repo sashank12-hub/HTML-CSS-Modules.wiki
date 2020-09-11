@@ -540,3 +540,91 @@ add("sai");
 "3sai"
 add("sai");
 "4sai"
+
+
+
+
+
+Method	Description
+document.getElementById(id)	Find an element by element id
+document.getElementsByTagName(name)	Find elements by tag name
+document.getElementsByClassName(name)	Find elements by class name
+Changing HTML Elements
+Property	Description
+element.innerHTML =  new html content	Change the inner HTML of an element
+element.attribute = new value	Change the attribute value of an HTML element
+element.style.property = new style	Change the style of an HTML element
+Method	Description
+element.setAttribute(attribute, value)	Change the attribute value of an HTML element
+Adding and Deleting Elements
+Method	Description
+document.createElement(element)	Create an HTML element
+document.removeChild(element)	Remove an HTML element
+document.appendChild(element)	Add an HTML element
+document.replaceChild(new, old)	Replace an HTML element
+document.write(text)	Write into the HTML output stream
+
+Adding Events Handlers
+Method	Description
+document.getElementById(id).onclick = function(){code}	Adding event handler code to an onclick event
+Finding HTML Objects
+The first HTML DOM Level 1 (1998), defined 11 HTML objects, object collections, and properties. These are still valid in HTML5.
+
+Later, in HTML DOM Level 3, more objects, collections, and properties were added.
+
+Property	Description	DOM
+document.anchors	Returns all <a> elements that have a name attribute	1
+document.applets	Returns all <applet> elements (Deprecated in HTML5)	1
+document.baseURI	Returns the absolute base URI of the document	3
+document.body	Returns the <body> element	1
+document.cookie	Returns the document's cookie	1
+document.doctype	Returns the document's doctype	3
+document.documentElement	Returns the <html> element	3
+document.documentMode	Returns the mode used by the browser	3
+document.documentURI	Returns the URI of the document	3
+document.domain	Returns the domain name of the document server	1
+document.domConfig	Obsolete. Returns the DOM configuration	3
+document.embeds	Returns all <embed> elements	3
+document.forms	Returns all <form> elements	1
+document.head	Returns the <head> element	3
+document.images	Returns all <img> elements	1
+document.implementation	Returns the DOM implementation	3
+document.inputEncoding	Returns the document's encoding (character set)	3
+document.lastModified	Returns the date and time the document was updated	3
+document.links	Returns all <area> and <a> elements that have a href attribute	1
+document.readyState	Returns the (loading) status of the document	3
+document.referrer	Returns the URI of the referrer (the linking document)	1
+document.scripts	Returns all <script> elements	3
+document.strictErrorChecking	Returns if error checking is enforced	3
+document.title	Returns the <title> element	1
+document.URL	Returns the complete URL of the document	1
+
+This example finds the element with id="main", and then finds all <p> elements inside "main":
+var x = document.getElementById("main");
+var y = x.getElementsByTagName("p");
+Finding HTML Elements
+Often, with JavaScript, you want to manipulate HTML elements.
+
+To do so, you have to find the elements first. There are several ways to do this:
+
+Finding HTML elements by id
+Finding HTML elements by tag name
+Finding HTML elements by class name
+Finding HTML elements by CSS selectors
+Finding HTML elements by HTML object collections
+This example finds the form element with id="frm1", in the forms collection, and displays all element values:var text = "";
+var i;var x = document.forms["frm1"];
+for (i = 0; i < x.length; i++) {
+  text += x.elements[i].value + "<br>";
+}
+document.getElementById("demo").innerHTML = text;
+
+<img id="myImage" src="smiley.gif">
+
+<script>
+document.getElementById("myImage").src = "landscape.jpg";
+<p id="p2">Hello World!</p>
+
+<script>
+document.getElementById("p2").style.color = "blue";
+</script>
