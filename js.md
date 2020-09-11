@@ -628,3 +628,12 @@ document.getElementById("myImage").src = "landscape.jpg";
 <script>
 document.getElementById("p2").style.color = "blue";
 </script>
+function onlyUnique(value, index, self) { 
+    return self.indexOf(value) === index;
+}
+
+// usage example:
+var a = ['a', 1, 'a', 2, '1'];
+var unique = a.filter( onlyUnique ); // returns ['a', 1, 2, '1']
+var r=ab.filter((a,b)=>ab.indexOf(a)===b );
+r;
