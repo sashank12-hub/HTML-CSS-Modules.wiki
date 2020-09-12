@@ -637,3 +637,222 @@ var a = ['a', 1, 'a', 2, '1'];
 var unique = a.filter( onlyUnique ); // returns ['a', 1, 2, '1']
 var r=ab.filter((a,b)=>ab.indexOf(a)===b );
 r;
+
+animation
+<!DOCTYPE html>
+<html>
+<style>
+#container {
+  width: 400px;
+  height: 400px;
+  position: relative;
+  background: yellow;
+}
+#animate {
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  background-color: red;
+}
+</style>
+<body>
+
+<p><button onclick="myMove()">Click Me</button></p> 
+
+<div id ="container">
+  <div id ="animate"></div>
+</div>
+
+<script>
+function myMove() {
+  var elem = document.getElementById("animate");   
+  var pos = 0;
+  var id = setInterval(frame, 4);
+  function frame() {
+    if (pos == 350) {
+      clearInterval(id);
+    } else {
+      pos+=10; 
+      elem.style.top = pos + "px"; 
+      elem.style.left = pos + "px"; 
+    }
+  }
+}
+</script>
+
+</body>
+</html>
+               dom event
+The onload and onunload events are triggered when the user enters or leaves the page.
+The onchange event is often used in combination with validation of input fields.
+
+Below is an example of how to use the onchange. The upperCase() function will be called when a user changes the content of an input field.
+<!DOCTYPE html>
+<html>
+<head>
+<script>
+function myFunction() {
+  var x = document.getElementById("fname");
+  x.value = x.value.toUpperCase();
+}
+</script>
+Enter your name: <input type="text" id="fname" onchange="myFunction()">
+
+<p>When you leave the input field, a function is triggered which transforms the input text to upper case.</p>
+
+</body>
+</html>
+
+</head>
+<body>
+
+The addEventListener() method attaches an event handler to the specified element.
+
+The addEventListener() method attaches an event handler to an element without overwriting existing event handlers.
+
+You can add many event handlers to one element.
+
+You can add many event handlers of the same type to one element, i.e two "click" events.
+
+You can add event listeners to any DOM object not only HTML elements. i.e the window object.
+
+The addEventListener() method makes it easier to control how the event reacts to bubbling.
+
+When using the addEventListener() method, the JavaScript is separated from the HTML markup, for better readability and allows you to add event listeners even when you do not control the HTML markup.
+
+You can easily remove an event listener by using the removeEventListener() method.
+
+Syntax
+element.addEventListener(event, function, useCapture);
+The first parameter is the type of the event (like "click" or "mousedown" or any other HTML DOM Event.)
+
+The second parameter is the function we want to call when the event occurs.
+
+The third parameter is a boolean value specifying whether to use event bubbling or event capturing. This parameter is optional.The addEventListener() method allows you to add many events to the same element, without overwriting existing events:
+
+Example
+element.addEventListener("click", myFunction);
+element.addEventListener("click", mySecondFunction);
+  
+
+<script>
+window.addEventListener("resize", function(){
+  document.getElementById("demo").innerHTML = Math.random();
+});
+</script>
+DOM Nodes
+According to the W3C HTML DOM standard, everything in an HTML document is a node:
+
+The entire document is a document node
+Every HTML element is an element node
+The text inside HTML elements are text nodes
+Every HTML attribute is an attribute node (deprecated)
+All comments are comment nodes
+DOM HTML tree
+With the HTML DOM, all nodes in the node tree can be accessed by JavaScript.
+
+New nodes can be created, and all nodes can be modified or deleted.
+
+Node Relationships
+The nodes in the node tree have a hierarchical relationship to each other.
+
+The terms parent, child, and sibling are used to describe the relationships.
+
+In a node tree, the top node is called the root (or root node)
+Every node has exactly one parent, except the root (which has no parent)
+A node can have a number of children
+Siblings (brothers or sisters) are nodes with the same parent
+<html>
+
+  <head>
+    <title>DOM Tutorial</title>
+  </head>
+
+  <body>
+    <h1>DOM Lesson one</h1>
+    <p>Hello world!</p>
+  </body>
+
+</html>
+Node tree
+From the HTML above you can read:
+
+<html> is the root node
+<html> has no parents
+<html> is the parent of <head> and <body>
+<head> is the first child of <html>
+<body> is the last child of <html>
+and:
+
+<head> has one child: <title>
+<title> has one child (a text node): "DOM Tutorial"
+<body> has two children: <h1> and <p>
+<h1> has one child: "DOM Lesson one"
+<p> has one child: "Hello world!"
+<h1> and <p> are siblings
+Navigating Between Nodes
+You can use the following node properties to navigate between nodes with JavaScript:
+
+parentNode
+childNodes[nodenumber]
+firstChild
+lastChild
+nextSibling
+previousSibling
+<html>
+<body>
+
+<h1 id="id01">My First Page</h1>
+<p id="id02">Hello!</p>
+
+<script>
+document.getElementById("id02").innerHTML = document.getElementById("id01").childNodes[0].nodeValue;
+</script>
+To add a new element to the HTML DOM, you must create the element (element node) first, and then append it to an existing element.
+</body>
+</html>
+
+<div id="div1">
+  <p id="p1">This is a paragraph.</p>
+  <p id="p2">This is another paragraph.</p>
+</div>
+
+<script>
+var para = document.createElement("p");
+var node = document.createTextNode("This is new.");
+para.appendChild(node);
+
+var element = document.getElementById("div1");
+element.appendChild(para);
+</script>
+
+Removing Existing HTML Elements
+To remove an HTML element, use the remove() method:
+
+Example
+<div>
+  <p id="p1">This is a paragraph.</p>
+  <p id="p2">This is another paragraph.</p>
+</div>
+
+<script>
+var elmnt = document.getElementById("p1");
+elmnt.remove();
+</script>
+To replace an element to the HTML DOM, use the replaceChild() method:
+
+Example
+<div id="div1">
+  <p id="p1">This is a paragraph.</p>
+  <p id="p2">This is another paragraph.</p>
+</div>
+
+<script>
+var para = document.createElement("p");
+var node = document.createTextNode("This is new.");
+para.appendChild(node);
+
+var parent = document.getElementById("div1");
+var child = document.getElementById("p1");
+parent.replaceChild(para, child);
+</script>
