@@ -21,4 +21,10 @@ function myFunction() {
 
   document.getElementById("demo").innerHTML = "The AREA element was created, and you can now click on the venus area in the image.";
 }
-
+addresstag
+function myFunction() {
+  var x = document.createElement("ADDRESS");
+  var t = document.createTextNode("Box 564, Disneyland, USA");
+  x.appendChild(t);
+  document.body.appendChild(x);
+}
