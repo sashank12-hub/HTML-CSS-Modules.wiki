@@ -856,3 +856,6 @@ var parent = document.getElementById("div1");
 var child = document.getElementById("p1");
 parent.replaceChild(para, child);
 </script>
+
+<p><strong>Note:</strong> Whitespace inside elements is considered as text, and text 
+is considered as nodes. In this example, index 0, 2 and 4 in DIV are text nodes.</p>
