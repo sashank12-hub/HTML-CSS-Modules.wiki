@@ -858,4 +858,47 @@ parent.replaceChild(para, child);
 </script>
 
 <p><strong>Note:</strong> Whitespace inside elements is considered as text, and text 
-is considered as nodes. In this example, index 0, 2 and 4 in DIV are text nodes.</p>
+is considered as nodes. In this example, index 0, 2 and 4 in DIV are text nodes.</p>     
+                                adding animation using js
+
+
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+.mat{
+  background-color:bisque;
+  animation-name: hello;
+  animation: hello 2s ease 0s 5 alternate ;
+}
+@keyframes hello{
+  0%{
+    background-color:blue;
+  }
+  50%{
+    background-color: aqua;
+  }
+  100%{
+    background-color: bisque;
+  }
+}
+
+
+
+  </style>
+</head>
+<body>
+  <a href="#" onclick="myfunction()" id="myanchor">click me</a>
+  <h1 id="H1"> hello hi</h1>
+  
+</body>
+<script>
+  function myfunction(){
+    var x=document.getElementById("H1");
+    x.className+=" mat";
+  }
+</script>
+</html>
