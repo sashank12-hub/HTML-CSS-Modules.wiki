@@ -191,3 +191,48 @@ mysql> SELECT CITY , FIRSTNAME FROM EXAMPLE_1
 20 rows in set (0.00 sec)
 USE ALTER TO CHANGE SCHEMA BUT TO CHANGE DATA USE UPDATE
 IF PRIMARY KEY IN TABLE ONE MATHES WITH COLUM IN TABLE 2 THEN THAT COLUM IS CALLED FOREIGN KEY OF TABLE 2 WRT TO TABLE 1
+CARDINALITY DINES MAX NO.OF RELATIONS AN ENTITY  CAN HAVE
+
+ER DIAGRAM HAS ENTITY,RELATION ,ATTRIBUTE ENITY IS ANY NOUN ,ATTRIBUTE IS QULAITIES WHICH SAY ABT ENTITY
+IN ER DIAGRAM RELATION BY **DIAMOND** AND ENTITY IN **RECTANGLE BOX**
+**ENTITY** IS ACTUAL DATA,WHERS AS **ENTITYTYPE** IS SCHEMA OF DATA I.E HEADINGS....
+PARTICIPATION IS PROPERTY OF RELATION NOT ENTITY (TOTAL,PARTIAL)
+
+
+JOIN,LEFT JOIN,RIGHT JOIN  
+LIMIT 7....
+
+
+
+
+
+
+
+
+
+cr(scrap)=er=nr=database
+
+CLOSURE OF ENTITY IS SET WAT ALL ENTITIES CANBE FOUND AFTER KMOWING IT.
+
+candidate key is** minimal **number of attribute,  how to find candiadate key is to look at every attribute and see closure of ech one and see if it can find all attruibutes fromit....
+
+decomposition of data: 3rows(original abc ) to 5 rows (afterab,ac) is lossy decomposition not to be done as we are forming extra rows which may confuse us....
+lossless:wen u combine u dont have extrarows
+
+wen ever ur breaking common attribute between tables should be a **candidate key in one of the  resulting   tables then lossless** will come.
+
+1nf== atomicity(every value to be simple single value) have each thing in seperate column ex name as first name and last name sep not as f,l in single column i.e in compositte attribute
+2nd nf==1nf and shouldnot be partial dependancy(we have abc table with ab as candidate key and part of ab ie b find c then it is partial dependency)
+prime attribute is part of candidate key
+
+any prime attribute of candatekey on ls of fd then it is not 2nf
+
+3nf==2nf and no transitive dependancy(if a is candidatekey and a find b and in return b can find c **__i.e not prime finding non prime__**)
+
+bcnf==best one with 0%redundancy hase to be in 3nf+ nontirvial fd(no trivil means x fd a then x should be a super key )
+
+
+
+
+
+
