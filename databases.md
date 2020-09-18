@@ -1,4 +1,4 @@
-
+see last day for interview qs
 -- Your code here!
 CREATE DATABASE EXAMPLE;
 SHOW DATABASES;
