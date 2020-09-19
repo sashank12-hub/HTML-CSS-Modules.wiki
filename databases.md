@@ -193,6 +193,21 @@ USE ALTER TO CHANGE SCHEMA BUT TO CHANGE DATA USE UPDATE
 IF PRIMARY KEY IN TABLE ONE MATHES WITH COLUM IN TABLE 2 THEN THAT COLUM IS CALLED FOREIGN KEY OF TABLE 2 WRT TO TABLE 1
 CARDINALITY DINES MAX NO.OF RELATIONS AN ENTITY  CAN HAVE
 
+
+order by and group by
+alias
+select e.fstname,s.fstname from employee as e join employee as s on e,superid=s.empid
+nested queries in non corelated
+select fsnamre from employe where salary=(slect min(salary) from emloyee);
+nested runs first
+****having clause is used with groupby**
+**not use whwere with groupby **
+
+
+
+
+
+
 ER DIAGRAM HAS ENTITY,RELATION ,ATTRIBUTE ENITY IS ANY NOUN ,ATTRIBUTE IS QULAITIES WHICH SAY ABT ENTITY
 IN ER DIAGRAM RELATION BY **DIAMOND** AND ENTITY IN **RECTANGLE BOX**
 **ENTITY** IS ACTUAL DATA,WHERS AS **ENTITYTYPE** IS SCHEMA OF DATA I.E HEADINGS....
