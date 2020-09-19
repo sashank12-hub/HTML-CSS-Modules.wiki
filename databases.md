@@ -248,6 +248,21 @@ bcnf==best one with 0%redundancy hase to be in 3nf+ nontirvial fd(no trivil mean
 
 
 
+salary highest===========================
+select salary from employee e
+where 2=(select count(disticnt salary) from employee p where e.salary<=p.salary)
+
+
+
+
+
+coreleted queries neste
+select fsname,lastnme,branchid from employee outer
+where salary>(select avg(salary) from employee where branchid=outer.branchid)  will run outer and inner loop eqch time and execute...
+
+
+
+
 
 
 
