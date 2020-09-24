@@ -257,8 +257,9 @@ where 2=(select count(disticnt salary) from employee p where e.salary<=p.salary)
 
 
 coreleted queries neste
-select fsname,lastnme,branchid from employee outer
-where salary>(select avg(salary) from employee where branchid=outer.branchid)  will run outer and inner loop eqch time and execute...
+select productName,buyPrice from products o
+    -> where buyPrice>(select avg(buyPrice) from products where productLine=o.productLine)
+    -> order by buyPrice desc; will run outer and inner loop eqch time and execute...
 
 
 
