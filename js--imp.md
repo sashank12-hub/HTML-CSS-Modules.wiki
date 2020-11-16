@@ -1,4 +1,4 @@
-filter,map,arrow,promise,async,pipe,routing,lazy loading,es6 features,immutability,project,
+filter,map,arrow,find,rest,spread,promise,async,pipe,routing,lazy loading,es6 features,immutability,project,
 
 es6--1,let,var let is block scope,var is function scope hoisted at top
 2.template literals - use "hdhdhd ${name} hhhffh" insted of"hdhd"+"name+"jhdhdhdh";
