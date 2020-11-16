@@ -56,3 +56,36 @@ let bugs = ["Ant", "Bee"];
 let animals = [...pets, "Tiger", "Wolf", "Zebra", ...bugs];
 
 alert(animals); // Cat,Dog,Parrot,Tiger,Wolf,Zebra,Ant,Bee
+
+var items=[{
+  name:'bike',price:2000},
+  {name:'albumn',price:3000},
+  {name:'albumnh',price:300}
+];
+const found=items.filter((item)=>{
+ // if(item.name=='albumn')
+  return item.price>=2000;
+});const found1=items.find((item)=>{
+ // if(item.name=='albumn')
+  return item.price==2000;
+});
+const found2=items.map((item)=>{
+  if(item.price>=400){
+    return item.price;
+  }})
+const found3=items.map((item)=>{
+  
+    return item.price;})
+const found4=items.reduce((total,item)=>{
+    return total+item.price;
+  },0)
+
+console.log(found);
+console.log(found1);
+console.log(found2);
+console.log(found3);
+console.log(found4);
+var arr1=[1,2,3,4,5,6];
+const found5=arr1.includes(2);
+
+  console.log(found5);
