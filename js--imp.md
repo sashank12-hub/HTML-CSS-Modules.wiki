@@ -32,6 +32,17 @@ function sortNames(...names) {
 
 alert(sortNames("Sarah", "Harry", "Peter")); // Harry,Peter,Sarah
 alert(sortNames("Tony", "Ben", "Rick", "Jos")); // John,Jos,Rick,Tony
+function sumAll(...args) { // args is the name for the array
+  let sum = 0;
+
+  for (let arg of args) sum += arg;
+
+  return sum;
+}
+
+alert( sumAll(1) ); // 1
+alert( sumAll(1, 2) ); // 3
+alert( sumAll(1, 2, 3) ); 
 6.The spread operator, which is also denoted by (...), performs the exact opposite function of the rest operator. The spread operator spreads out (i.e. splits up) an array and passes the values into the specified function, as shown in the following example:
 
 ExampleTry this code »
