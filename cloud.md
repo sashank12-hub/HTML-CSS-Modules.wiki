@@ -140,3 +140,20 @@ Amazon Elastic File System (Amazon EFS) provides simple, scalable, elastic file 
 Amazon EFS is designed to provide massively parallel shared access to thousands of Amazon EC2 instances. This enables your applications to achieve high levels of aggregate throughput and IOPS that scale as a file system grows, with consistent low latencies. 
 
 When an Amazon EFS file system is mounted on Amazon EC2 instances, it provides a standard file system interface and file system access semantics, which allows you to seamlessly integrate Amazon EFS with your existing applications and tools. Multiple Amazon EC2 instances can access an Amazon EFS file system at the same time, thus allowing Amazon EFS to provide a common data source for workloads and applications that run on more than one Amazon EC2 instance.
+
+
+
+
+Amazon Relational Database Service (Amazon RDS) makes it straightforward to set up, operate, and scale a relational database in the cloud. It provides cost-efficient and resizable capacity while automating time-consuming administration tasks such as provisioning hardware, setting up the database, patching, and making backups.
+
+Amazon RDS currently supports six database engines:
+
+Amazon Aurora: https://aws.amazon.com/rds/aurora/
+PostgreSQL: https://aws.amazon.com/rds/postgresql/
+MySQL: https://aws.amazon.com/rds/mysql/
+MariaDB: https://aws.amazon.com/rds/mariadb/
+Oracle: https://aws.amazon.com/rds/oracle/
+Microsoft SQL Server: https://aws.amazon.com/rds/sqlserver/
+You can use the AWS Database Migration Service (AWS DMS) (https://aws.amazon.com/dms) to quickly and securely migrate your databases to AWS.
+
+Amazon RDS is eligible for the AWS Free Tier.  More details on pricing for Amazon RDS are available here: https://aws.amazon.com/rds/pricing/
