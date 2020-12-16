@@ -61,6 +61,17 @@ Any spec declared with xit is marked as pending.
 xit("can be declared 'xit'", function() {
     expect(true).toBe(false);
   });
+¶
+And if you call the function pending anywhere in the spec body, no matter the expectations, the spec will be marked pending.
+toHaveBeenCalled()
+toHaveBeenCalledWith(123);
+ spyOn(foo, 'getBar').and.callThrough();
+
+  spyOn(foo, "getBar").and.returnValue(745);
+
+    spyOn(foo, "getBar").and.callFake(function(arguments, can, be, received) {
+      return 1001;
+    });
 
 
 
