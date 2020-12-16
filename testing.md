@@ -73,7 +73,7 @@ toHaveBeenCalledWith(123);
       return 1001;
     });
 
-
+ spyOn(foo, "setBar").and.throwError("quux");
 
 
 
