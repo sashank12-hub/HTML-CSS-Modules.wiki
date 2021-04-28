@@ -9,7 +9,7 @@ operators: +,-,*,/,>,<,type of,
 java script
 .call..apply
 typeof
-numbers,strings,boolean,null,nan
+numbers,strings,boolean,null,nan* * * 
 const
 dynamic programming> any dta data tpe
 objetcs
@@ -30,6 +30,8 @@ const obj1={
     for(key in obj){
         console.log(key,obj[key]);}}
     
+***
+
 function Address(street,city,zipcode){ 
     this.street=street;
     this.city=city;
@@ -903,3 +905,4 @@ is considered as nodes. In this example, index 0, 2 and 4 in DIV are text nodes.
 </script>
 </html>
 var re=(/^(Mr\.|Mrs\.|Dr\.|Er\.|Ms\.)\s?[a-z|A-Z]+$/)should start so^ and contain'Mr.', 'Mrs.', 'Ms.', 'Dr.', or 'Er.',zero or one whitespace so \s? amd end with letters one or more so +$
+***
